@@ -1,0 +1,62 @@
+{
+  "year": 2026,
+  "month": 12,
+  "scrape_time": "2026-12-05T03:28:08.017698",
+  "total": 6,
+  "results": [
+    {
+      "drug_name": "ZARXIO",
+      "generic_name": "FILGRASTIM-SNDZ",
+      "application_number": "BLA125553",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-01",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125553"
+    },
+    {
+      "drug_name": "DAPAGLIFLOZIN",
+      "generic_name": "DAPAGLIFLOZIN",
+      "application_number": "ANDA211478",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211478"
+    },
+    {
+      "drug_name": "ENTECAVIR",
+      "generic_name": "ENTECAVIR",
+      "application_number": "ANDA206872",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206872"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "NDA219846",
+      "submission_type": "ORIG",
+      "submission_status": "TA",
+      "approval_date": "2026-12-01",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219846"
+    },
+    {
+      "drug_name": "EKTERLY",
+      "generic_name": "SEBETRALSTAT",
+      "application_number": "NDA219301",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219301"
+    },
+    {
+      "drug_name": "MINI NICOTINE",
+      "generic_name": "NICOTINE POLACRILEX",
+      "application_number": "ANDA207868",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-01",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207868"
+    }
+  ]
+}
