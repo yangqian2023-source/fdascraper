@@ -1,9 +1,54 @@
 {
   "year": 2026,
   "month": 12,
-  "scrape_time": "2026-12-07T03:09:09.870508",
-  "total": 6,
+  "scrape_time": "2026-12-08T07:28:32.456767",
+  "total": 12,
   "results": [
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "NDA219846",
+      "submission_type": "ORIG",
+      "submission_status": "TA",
+      "approval_date": "2026-12-01",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219846"
+    },
+    {
+      "drug_name": "EKTERLY",
+      "generic_name": "SEBETRALSTAT",
+      "application_number": "NDA219301",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219301"
+    },
+    {
+      "drug_name": "OZEMPIC",
+      "generic_name": "ORAL SEMAGLUTIDE",
+      "application_number": "NDA213051",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213051"
+    },
+    {
+      "drug_name": "OZEMPIC",
+      "generic_name": "ORAL SEMAGLUTIDE",
+      "application_number": "NDA213051",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213051"
+    },
+    {
+      "drug_name": "MINI NICOTINE",
+      "generic_name": "NICOTINE POLACRILEX",
+      "application_number": "ANDA207868",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-01",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207868"
+    },
     {
       "drug_name": "ZARXIO",
       "generic_name": "FILGRASTIM-SNDZ",
@@ -12,6 +57,33 @@
       "submission_status": "AP",
       "approval_date": "2026-12-01",
       "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125553"
+    },
+    {
+      "drug_name": "DEXTROSE",
+      "generic_name": "DEXTROSE MONOHYDRATE",
+      "application_number": "NDA018080",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA018080"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA219549",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219549"
+    },
+    {
+      "drug_name": "DEXTROSE",
+      "generic_name": "DEXTROSE MONOHYDRATE",
+      "application_number": "NDA019893",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA019893"
     },
     {
       "drug_name": "DAPAGLIFLOZIN",
@@ -32,31 +104,13 @@
       "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206872"
     },
     {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA219846",
-      "submission_type": "ORIG",
-      "submission_status": "TA",
-      "approval_date": "2026-12-01",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219846"
-    },
-    {
-      "drug_name": "EKTERLY",
-      "generic_name": "SEBETRALSTAT",
-      "application_number": "NDA219301",
+      "drug_name": "FYARRO",
+      "generic_name": "SIROLIMUS",
+      "application_number": "NDA213312",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219301"
-    },
-    {
-      "drug_name": "MINI NICOTINE",
-      "generic_name": "NICOTINE POLACRILEX",
-      "application_number": "ANDA207868",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-01",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207868"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213312"
     }
   ]
 }
