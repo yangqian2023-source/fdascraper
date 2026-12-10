@@ -1,81 +1,9 @@
 {
   "year": 2026,
   "month": 12,
-  "scrape_time": "2026-12-09T06:31:34.639399",
+  "scrape_time": "2026-12-10T10:15:07.553199",
   "total": 42,
   "results": [
-    {
-      "drug_name": "DEXTROSE",
-      "generic_name": "DEXTROSE MONOHYDRATE",
-      "application_number": "NDA019893",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA019893"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA205991",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
-    },
     {
       "drug_name": "Unknown",
       "generic_name": "Unknown",
@@ -131,31 +59,49 @@
       "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219549"
     },
     {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA209460",
+      "drug_name": "DEXTROSE",
+      "generic_name": "DEXTROSE MONOHYDRATE",
+      "application_number": "NDA019893",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA019893"
     },
     {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA209460",
+      "drug_name": "DAPAGLIFLOZIN",
+      "generic_name": "DAPAGLIFLOZIN",
+      "application_number": "ANDA211478",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211478"
     },
     {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA209460",
+      "drug_name": "ENTECAVIR",
+      "generic_name": "ENTECAVIR",
+      "application_number": "ANDA206872",
       "submission_type": "SUPPL",
       "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206872"
+    },
+    {
+      "drug_name": "ZIEXTENZO",
+      "generic_name": "PEGFILGRASTIM-BMEZ",
+      "application_number": "BLA761045",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-04",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761045"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "BLA761435",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
       "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761435"
     },
     {
       "drug_name": "FYARRO",
@@ -221,42 +167,6 @@
       "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA216256"
     },
     {
-      "drug_name": "DAPAGLIFLOZIN",
-      "generic_name": "DAPAGLIFLOZIN",
-      "application_number": "ANDA211478",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211478"
-    },
-    {
-      "drug_name": "ENTECAVIR",
-      "generic_name": "ENTECAVIR",
-      "application_number": "ANDA206872",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206872"
-    },
-    {
-      "drug_name": "ZIEXTENZO",
-      "generic_name": "PEGFILGRASTIM-BMEZ",
-      "application_number": "BLA761045",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-04",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761045"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "BLA761435",
-      "submission_type": "ORIG",
-      "submission_status": "AP",
-      "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761435"
-    },
-    {
       "drug_name": "Unknown",
       "generic_name": "Unknown",
       "application_number": "NDA219846",
@@ -273,6 +183,33 @@
       "submission_status": "AP",
       "approval_date": "2026-12-04",
       "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022562"
+    },
+    {
+      "drug_name": "ITRACONAZOLE",
+      "generic_name": "ITRACONAZOLE",
+      "application_number": "ANDA209460",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+    },
+    {
+      "drug_name": "ITRACONAZOLE",
+      "generic_name": "ITRACONAZOLE",
+      "application_number": "ANDA209460",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+    },
+    {
+      "drug_name": "ITRACONAZOLE",
+      "generic_name": "ITRACONAZOLE",
+      "application_number": "ANDA209460",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
     },
     {
       "drug_name": "EKTERLY",
@@ -381,6 +318,69 @@
       "submission_status": "AP",
       "approval_date": "2026-12-03",
       "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA075924"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
     }
   ]
 }
