@@ -1,43 +1,61 @@
 药品名称	通用名	申请号	提交类型	状态	审批日期	链接
-Unknown	Unknown	BLA761377	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761377
+TOPIRAMATE	TOPIRAMATE	ANDA217231	SUPPL	AP	2026-12-01	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA217231
+TRANEXAMIC ACID	TRANEXAMIC ACID	ANDA206713	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206713
+TRANEXAMIC ACID	TRANEXAMIC ACID	ANDA201580	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA201580
+CHILDRENS ADVIL	IBUPROFEN	NDA020589	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA020589
+REVATIO	SILDENAFIL CITRATE	NDA021845	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA021845
+Unknown	Unknown	ANDA218432	ORIG	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA218432
+MINI NICOTINE	NICOTINE POLACRILEX	ANDA207868	SUPPL	AP	2026-12-01	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207868
+FENOFIBRATE	FENOFIBRATE	ANDA213864	SUPPL	AP	2026-12-08	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA213864
+Unknown	Unknown	ANDA076788	SUPPL	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA076788
+Unknown	Unknown	ANDA220813	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220813
+GAZYVA	OBINUTUZUMAB	BLA125486	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125486
+PRAZIQUANTEL	PRAZIQUANTEL	ANDA220882	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220882
+Unknown	Unknown	BLA125553	SUPPL	AP	2026-12-01	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125553
+ESCITALOPRAM OXALATE	ESCITALOPRAM OXALATE	ANDA202221	SUPPL	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA202221
+ESCITALOPRAM OXALATE	ESCITALOPRAM	ANDA202227	SUPPL	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA202227
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA075919	SUPPL	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA075919
+Unknown	Unknown	ANDA075924	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA075924
 DIVALPROEX SODIUM	DIVALPROEX SODIUM	ANDA090554	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA090554
 DIVALPROEX SODIUM	DIVALPROEX SODIUM	ANDA090554	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA090554
 DIVALPROEX SODIUM	DIVALPROEX SODIUM	ANDA090554	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA090554
 DEXTROSE	DEXTROSE MONOHYDRATE	NDA018080	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA018080
+Unknown	Unknown	BLA761377	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761377
+Unknown	Unknown	NDA221259	ORIG	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA221259
+DATROWAY	DATOPOTAMAB DERUXTECAN	BLA761394	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761394
 Unknown	Unknown	ANDA219549	ORIG	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219549
+INFUVITE PEDIATRIC	MULTIPLE VITAMINS INJECTION	NDA021265	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA021265
 DEXTROSE	DEXTROSE MONOHYDRATE	NDA019893	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA019893
 DAPAGLIFLOZIN	DAPAGLIFLOZIN	ANDA211478	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211478
 ENTECAVIR	ENTECAVIR	ANDA206872	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206872
 ZIEXTENZO	PEGFILGRASTIM-BMEZ	BLA761045	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761045
 Unknown	Unknown	BLA761435	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761435
-FYARRO	SIROLIMUS	NDA213312	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213312
-TASIGNA	NILOTINIB	NDA022068	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022068
-VELEXBRU	TIRABRUTINIB	NDA219758	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219758
-Unknown	Unknown	ANDA219225	ORIG	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219225
-NINTEDANIB	NINTEDANIB	ANDA219819	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219819
-NINTEDANIB	NINTEDANIB	ANDA219819	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219819
-Unknown	Unknown	ANDA216256	ORIG	TA	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA216256
-Unknown	Unknown	NDA219846	ORIG	TA	2026-12-01	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219846
-CARBAGLU	CARGLUMIC ACID	NDA022562	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022562
 ITRACONAZOLE	ITRACONAZOLE	ANDA209460	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460
 ITRACONAZOLE	ITRACONAZOLE	ANDA209460	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460
 ITRACONAZOLE	ITRACONAZOLE	ANDA209460	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460
-EKTERLY	SEBETRALSTAT	NDA219301	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219301
-OZEMPIC	ORAL SEMAGLUTIDE	NDA213051	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213051
-OZEMPIC	ORAL SEMAGLUTIDE	NDA213051	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213051
-Unknown	Unknown	ANDA220679	ORIG	TA	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220679
-CHILDRENS ADVIL	IBUPROFEN	NDA020589	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA020589
-MINI NICOTINE	NICOTINE POLACRILEX	ANDA207868	SUPPL	AP	2026-12-01	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207868
-Unknown	Unknown	ANDA220813	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220813
-Unknown	Unknown	ANDA220882	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220882
-GAZYVA	OBINUTUZUMAB	BLA125486	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125486
+Unknown	Unknown	BLA761461	ORIG	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761461
+Unknown	Unknown	BLA761462	ORIG	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761462
+Unknown	Unknown	BLA761471	ORIG	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761471
+CLARITIN	LORATADINE	NDA019658	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA019658
+LUMVOA	VELIGROTUG	BLA761530	SUPPL	AP	2026-12-08	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761530
 Unknown	Unknown	ANDA220995	ORIG	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220995
-ZARXIO	FILGRASTIM-SNDZ	BLA125553	SUPPL	AP	2026-12-01	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125553
-Unknown	Unknown	ANDA075924	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA075924
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
-Unknown	Unknown	ANDA205991	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991
+Unknown	Unknown	ANDA074170	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA074170
+MESALAMINE	MESALAMINE	ANDA211858	SUPPL	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211858
+FYARRO	SIROLIMUS	NDA213312	SUPPL	AP	2026-12-02	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213312
+TEPMETKO	TEPOTINIB HYDROCHLORIDE	NDA214096	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA214096
+CLINDAMYCIN PHOSPHATE	CLINDAMYCIN PHOSPHATE	NDA208083	SUPPL	AP	2026-12-08	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA208083
+Unknown	Unknown	ANDA207694	SUPPL	AP	2026-12-09	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207694
+Unknown	Unknown	NDA022068	SUPPL	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022068
+ESCITALOPRAM OXALATE	ESCITALOPRAM OXALATE	ANDA079062	SUPPL	AP	2026-12-08	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA079062
+Unknown	Unknown	NDA022473	SUPPL	AP	2026-12-04	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022473
+Unknown	Unknown	NDA218276	SUPPL	AP	2026-12-08	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA218276
+Unknown	Unknown	ANDA218299	ORIG	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA218299
+VELEXBRU	TIRABRUTINIB	NDA219758	ORIG	AP	2026-12-03	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219758
+ESCITALOPRAM	ESCITALOPRAM	ANDA202754	SUPPL	AP	2026-12-07	https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA202754
