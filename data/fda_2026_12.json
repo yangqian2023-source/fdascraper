@@ -1,539 +1,584 @@
 {
   "year": 2026,
   "month": 12,
-  "scrape_time": "2026-12-28T01:58:30.258798",
-  "total": 59,
+  "scrape_time": "2026-12-29T04:09:21.227062",
+  "total": 64,
   "results": [
     {
-      "drug_name": "LITFULO",
-      "generic_name": "RITLECITINIB",
-      "application_number": "NDA215830",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA215830"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA216256",
-      "submission_type": "ORIG",
-      "submission_status": "TA",
-      "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA216256"
-    },
-    {
-      "drug_name": "CAMZYOS",
-      "generic_name": "MAVACAMTEN",
-      "application_number": "NDA214998",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA214998"
-    },
-    {
-      "drug_name": "DARZALEX FASPRO",
-      "generic_name": "DARATUMUMAB AND HYALURONIDASE-FIHJ (HUMAN RECOMBINANT)",
-      "application_number": "BLA761145",
+      "drug_name": "XOFLUZA",
+      "generic_name": "BALOXAVIR MARBOXIL",
+      "application_number": "NDA214410",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761145"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA214410"
     },
     {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA218765",
-      "submission_type": "ORIG",
-      "submission_status": "TA",
-      "approval_date": "2026-12-04",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA218765"
-    },
-    {
-      "drug_name": "PANCREAZE",
-      "generic_name": "PANCRELIPASE LIPASE, PANCRELIPASE AMYLASE, AND PANCRELIPASE PROTEASE",
-      "application_number": "BLA022523",
+      "drug_name": "ESCITALOPRAM OXALATE",
+      "generic_name": "ESCITALOPRAM",
+      "application_number": "ANDA202227",
       "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA022523"
-    },
-    {
-      "drug_name": "NINTEDANIB",
-      "generic_name": "NINTEDANIB",
-      "application_number": "ANDA219819",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-04",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219819"
-    },
-    {
-      "drug_name": "NINTEDANIB",
-      "generic_name": "NINTEDANIB",
-      "application_number": "ANDA219819",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219819"
-    },
-    {
-      "drug_name": "TOFACITINIB",
-      "generic_name": "TOFACITINIB",
-      "application_number": "ANDA219830",
-      "submission_type": "ORIG",
       "submission_status": "AP",
       "approval_date": "2026-12-07",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219830"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA202227"
     },
     {
-      "drug_name": "RIVAROXABAN",
-      "generic_name": "RIVAROXABAN",
-      "application_number": "ANDA208555",
+      "drug_name": "ESCITALOPRAM OXALATE",
+      "generic_name": "ESCITALOPRAM OXALATE",
+      "application_number": "ANDA202221",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-11",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA208555"
+      "approval_date": "2026-12-07",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA202221"
     },
     {
-      "drug_name": "INREBIC",
-      "generic_name": "FEDRATINIB HYDROCHLORIDE",
-      "application_number": "NDA212327",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA212327"
-    },
-    {
-      "drug_name": "ADALIMUMAB",
-      "generic_name": "ADALIMUMAB-FKJP",
-      "application_number": "BLA761154",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-15",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761154"
-    },
-    {
-      "drug_name": "ADALIMUMAB",
-      "generic_name": "ADALIMUMAB-FKJP",
-      "application_number": "BLA761154",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-16",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761154"
-    },
-    {
-      "drug_name": "TERIPARATIDE",
-      "generic_name": "TERIPARATIDE",
-      "application_number": "ANDA215844",
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA218503",
       "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-10",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA218503"
+    },
+    {
+      "drug_name": "SOLIQUA 100/33",
+      "generic_name": "INSULIN GLARGINE AND LIXISENATIDE",
+      "application_number": "BLA208673",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-18",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA208673"
+    },
+    {
+      "drug_name": "FIDAXOMICIN",
+      "generic_name": "FIDAXOMICIN",
+      "application_number": "ANDA220995",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-04",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220995"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA205991",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205991"
+    },
+    {
+      "drug_name": "BEYFORTUS",
+      "generic_name": "NIRSEVIMAB",
+      "application_number": "BLA761328",
+      "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-14",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA215844"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761328"
     },
     {
-      "drug_name": "DIFFERIN",
-      "generic_name": "ADAPALENE",
-      "application_number": "NDA020380",
+      "drug_name": "SUMATRIPTAN",
+      "generic_name": "SUMATRIPTAN SUCCINATE",
+      "application_number": "ANDA078327",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-15",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA020380"
+      "approval_date": "2026-12-14",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA078327"
     },
     {
-      "drug_name": "TRANEXAMIC ACID",
-      "generic_name": "TRANEXAMIC ACID",
-      "application_number": "ANDA212676",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-07",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA212676"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA213051",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213051"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA213051",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213051"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA219846",
-      "submission_type": "ORIG",
-      "submission_status": "TA",
-      "approval_date": "2026-12-01",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219846"
-    },
-    {
-      "drug_name": "VENCLEXTA",
-      "generic_name": "VENETOCLAX",
-      "application_number": "NDA208573",
+      "drug_name": "TALVEY",
+      "generic_name": "TALQUETAMAB-TGVS",
+      "application_number": "BLA761342",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-10",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA208573"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761342"
     },
     {
-      "drug_name": "MOUNJARO",
-      "generic_name": "TIRZEPATIDE",
-      "application_number": "NDA215866",
+      "drug_name": "TALVEY",
+      "generic_name": "TALQUETAMAB-TGVS",
+      "application_number": "BLA761342",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA215866"
+      "approval_date": "2026-12-10",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761342"
+    },
+    {
+      "drug_name": "DIVALPROEX SODIUM",
+      "generic_name": "DIVALPROEX SODIUM",
+      "application_number": "ANDA090554",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA090554"
+    },
+    {
+      "drug_name": "DIVALPROEX SODIUM",
+      "generic_name": "DIVALPROEX SODIUM",
+      "application_number": "ANDA090554",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA090554"
+    },
+    {
+      "drug_name": "DIVALPROEX SODIUM",
+      "generic_name": "DIVALPROEX SODIUM",
+      "application_number": "ANDA090554",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA090554"
     },
     {
       "drug_name": "Unknown",
       "generic_name": "Unknown",
-      "application_number": "ANDA218803",
+      "application_number": "ANDA219005",
       "submission_type": "ORIG",
       "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA218803"
+      "approval_date": "2026-12-09",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219005"
     },
     {
-      "drug_name": "VIJOICE",
-      "generic_name": "ALPELISIB",
-      "application_number": "NDA215039",
+      "drug_name": "FOLLISTIM AQ",
+      "generic_name": "FOLLITROPIN",
+      "application_number": "BLA021211",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-16",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA215039"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA021211"
     },
     {
-      "drug_name": "CARBAGLU",
-      "generic_name": "CARGLUMIC ACID",
-      "application_number": "NDA022562",
+      "drug_name": "FOLLISTIM AQ",
+      "generic_name": "FOLLITROPIN",
+      "application_number": "BLA021211",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-04",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022562"
+      "approval_date": "2026-12-16",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA021211"
     },
     {
-      "drug_name": "GLEMWAY",
-      "generic_name": "SEMAGLUTIDE AND CAGRILINTIDE",
-      "application_number": "NDA220573",
-      "submission_type": "ORIG",
-      "submission_status": "AP",
-      "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA220573"
-    },
-    {
-      "drug_name": "EKTERLY",
-      "generic_name": "SEBETRALSTAT",
-      "application_number": "NDA219301",
+      "drug_name": "DEXTROSE",
+      "generic_name": "DEXTROSE MONOHYDRATE",
+      "application_number": "NDA018080",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-02",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA219301"
-    },
-    {
-      "drug_name": "PROGESTERONE",
-      "generic_name": "PROGESTERONE",
-      "application_number": "ANDA217944",
-      "submission_type": "ORIG",
-      "submission_status": "AP",
-      "approval_date": "2026-12-10",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA217944"
-    },
-    {
-      "drug_name": "DEXAMETHASONE SODIUM PHOSPHATE",
-      "generic_name": "DEXAMETHASONE SODIUM PHOSPHATE",
-      "application_number": "ANDA040572",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA040572"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA209637",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA209637"
-    },
-    {
-      "drug_name": "XULTOPHY 100/3.6",
-      "generic_name": "INSULIN DEGLUDEC AND LIRAGLUTIDE",
-      "application_number": "BLA208583",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA208583"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA217559",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-15",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA217559"
-    },
-    {
-      "drug_name": "POMBILITI ATGA",
-      "generic_name": "CIPAGLUCOSIDASE ALFA-ATGA",
-      "application_number": "BLA761204",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-11",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761204"
-    },
-    {
-      "drug_name": "XELJANZ",
-      "generic_name": "TOFACITINIB",
-      "application_number": "NDA203214",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA203214"
-    },
-    {
-      "drug_name": "MINI NICOTINE",
-      "generic_name": "NICOTINE POLACRILEX",
-      "application_number": "ANDA207868",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-01",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA207868"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA220679",
-      "submission_type": "ORIG",
-      "submission_status": "TA",
       "approval_date": "2026-12-03",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220679"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA018080"
     },
     {
-      "drug_name": "ARMLUPEG",
-      "generic_name": "PEGFILGRASTIM-UNNE",
-      "application_number": "BLA761212",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-10",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761212"
-    },
-    {
-      "drug_name": "FENOFIBRATE",
-      "generic_name": "FENOFIBRATE",
-      "application_number": "ANDA213864",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA213864"
-    },
-    {
-      "drug_name": "JAKAFI XR",
-      "generic_name": "RUXOLITINIB",
-      "application_number": "NDA217180",
+      "drug_name": "OJJAARA",
+      "generic_name": "MOMELOTINIB",
+      "application_number": "NDA216873",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA217180"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA216873"
     },
     {
-      "drug_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "generic_name": "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE",
-      "application_number": "ANDA218432",
+      "drug_name": "CAVERJECT IMPULSE",
+      "generic_name": "ALPROSTADIL",
+      "application_number": "NDA021212",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA021212"
+    },
+    {
+      "drug_name": "LISRAYA",
+      "generic_name": "BREPOCITINIB",
+      "application_number": "NDA220106",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA220106"
+    },
+    {
+      "drug_name": "VYLOY",
+      "generic_name": "ZOLBETUXIMAB",
+      "application_number": "BLA761365",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-16",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761365"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA075924",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA075924"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA075919",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-07",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA075919"
+    },
+    {
+      "drug_name": "OFLOXACIN",
+      "generic_name": "OFLOXACIN",
+      "application_number": "ANDA221170",
       "submission_type": "ORIG",
       "submission_status": "AP",
-      "approval_date": "2026-12-07",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA218432"
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA221170"
     },
     {
-      "drug_name": "XELJANZ XR",
-      "generic_name": "TOFACITINIB",
-      "application_number": "NDA208246",
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA077159",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-17",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA208246"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA077159"
     },
     {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA206321",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA206321"
-    },
-    {
-      "drug_name": "KIMMTRAK",
-      "generic_name": "TEBENTAFUSP",
-      "application_number": "BLA761228",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-11",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761228"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "ANDA076788",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-07",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA076788"
-    },
-    {
-      "drug_name": "CIBINQO",
-      "generic_name": "ABROCITINIB",
-      "application_number": "NDA213871",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA213871"
-    },
-    {
-      "drug_name": "DIFFERIN EPIDUO",
-      "generic_name": "ADAPALENE AND BENZOYL PEROXIDE",
-      "application_number": "NDA220736",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-15",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA220736"
-    },
-    {
-      "drug_name": "Unknown",
-      "generic_name": "Unknown",
-      "application_number": "NDA216352",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-11",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA216352"
-    },
-    {
-      "drug_name": "MODAFINIL",
-      "generic_name": "MODAFINIL",
-      "application_number": "NDA020717",
+      "drug_name": "USTEKINUMAB-TTWE",
+      "generic_name": "USTEKINUMAB-TTWE",
+      "application_number": "BLA761373",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-09",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA020717"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761373"
+    },
+    {
+      "drug_name": "ARAYHU",
+      "generic_name": "ATOMOXETINE HYDROCHLORIDE",
+      "application_number": "NDA221259",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-04",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA221259"
+    },
+    {
+      "drug_name": "OPFOLDA",
+      "generic_name": "MIGLUSTAT",
+      "application_number": "NDA215211",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-11",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA215211"
     },
     {
       "drug_name": "Unknown",
       "generic_name": "Unknown",
-      "application_number": "BLA761255",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-16",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761255"
+      "application_number": "ANDA221234",
+      "submission_type": "ORIG",
+      "submission_status": "TA",
+      "approval_date": "2026-12-10",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA221234"
     },
     {
-      "drug_name": "REVATIO",
-      "generic_name": "SILDENAFIL CITRATE",
-      "application_number": "NDA021845",
+      "drug_name": "VONJO",
+      "generic_name": "PACRITINIB",
+      "application_number": "NDA208712",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-04",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA021845"
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA208712"
     },
     {
-      "drug_name": "TRULICITY",
-      "generic_name": "DULAGLUTIDE",
-      "application_number": "BLA125469",
+      "drug_name": "FINJOZY",
+      "generic_name": "SERTRALINE HYDROCHLORIDE",
+      "application_number": "ANDA214790",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA214790"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "BLA761377",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761377"
+    },
+    {
+      "drug_name": "LIRAGLUTIDE",
+      "generic_name": "LIRAGLUTIDE",
+      "application_number": "NDA022341",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-18",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125469"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA022341"
     },
     {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
+      "drug_name": "ENTECAVIR",
+      "generic_name": "ENTECAVIR",
+      "application_number": "ANDA206872",
       "submission_type": "SUPPL",
       "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA206872"
     },
     {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
-    },
-    {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
-    },
-    {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
-    },
-    {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
-    },
-    {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
-    },
-    {
-      "drug_name": "ITRACONAZOLE",
-      "generic_name": "ITRACONAZOLE",
-      "application_number": "ANDA205573",
-      "submission_type": "SUPPL",
-      "submission_status": "AP",
-      "approval_date": "2026-12-08",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA205573"
-    },
-    {
-      "drug_name": "DAPSONE",
-      "generic_name": "DAPSONE",
-      "application_number": "ANDA215539",
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA211127",
       "submission_type": "ORIG",
       "submission_status": "AP",
-      "approval_date": "2026-12-16",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA215539"
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211127"
     },
     {
-      "drug_name": "GAZYVA",
-      "generic_name": "OBINUTUZUMAB",
-      "application_number": "BLA125486",
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA219549",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA219549"
+    },
+    {
+      "drug_name": "DAPAGLIFLOZIN",
+      "generic_name": "DAPAGLIFLOZIN",
+      "application_number": "ANDA211478",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-02",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA211478"
+    },
+    {
+      "drug_name": "DATROWAY",
+      "generic_name": "DATOPOTAMAB DERUXTECAN",
+      "application_number": "BLA761394",
       "submission_type": "SUPPL",
       "submission_status": "AP",
       "approval_date": "2026-12-04",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA125486"
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761394"
+    },
+    {
+      "drug_name": "OLANZAPINE",
+      "generic_name": "OLANZAPINE",
+      "application_number": "ANDA200221",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-10",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA200221"
+    },
+    {
+      "drug_name": "OLANZAPINE",
+      "generic_name": "OLANZAPINE",
+      "application_number": "ANDA200221",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-10",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA200221"
+    },
+    {
+      "drug_name": "OLANZAPINE",
+      "generic_name": "OLANZAPINE",
+      "application_number": "ANDA200221",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-10",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA200221"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA220206",
+      "submission_type": "ORIG",
+      "submission_status": "TA",
+      "approval_date": "2026-12-07",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA220206"
+    },
+    {
+      "drug_name": "INFUVITE PEDIATRIC",
+      "generic_name": "MULTIPLE VITAMINS INJECTION",
+      "application_number": "NDA021265",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA021265"
+    },
+    {
+      "drug_name": "ITRACONAZOLE",
+      "generic_name": "ITRACONAZOLE",
+      "application_number": "ANDA209460",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+    },
+    {
+      "drug_name": "ITRACONAZOLE",
+      "generic_name": "ITRACONAZOLE",
+      "application_number": "ANDA209460",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+    },
+    {
+      "drug_name": "ITRACONAZOLE",
+      "generic_name": "ITRACONAZOLE",
+      "application_number": "ANDA209460",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA209460"
+    },
+    {
+      "drug_name": "ZURZUVAE",
+      "generic_name": "ZURANOLONE",
+      "application_number": "NDA217369",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-17",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA217369"
+    },
+    {
+      "drug_name": "USTEKINUMAB-TTWE",
+      "generic_name": "USTEKINUMAB-TTWE",
+      "application_number": "BLA761425",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-09",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761425"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "NDA215256",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-18",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA215256"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA204536",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-16",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA204536"
+    },
+    {
+      "drug_name": "CLARITIN",
+      "generic_name": "LORATADINE",
+      "application_number": "NDA019658",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-04",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA019658"
+    },
+    {
+      "drug_name": "ZIEXTENZO",
+      "generic_name": "PEGFILGRASTIM-BMEZ",
+      "application_number": "BLA761045",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-04",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761045"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "BLA761435",
+      "submission_type": "ORIG",
+      "submission_status": "AP",
+      "approval_date": "2026-12-03",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=BLA761435"
+    },
+    {
+      "drug_name": "OPZELURA",
+      "generic_name": "RUXOLITINIB",
+      "application_number": "NDA215309",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-18",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA215309"
+    },
+    {
+      "drug_name": "Unknown",
+      "generic_name": "Unknown",
+      "application_number": "ANDA203424",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-14",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA203424"
+    },
+    {
+      "drug_name": "METFORMIN HYDROCHLORIDE",
+      "generic_name": "METFORMIN HYDROCHLORIDE",
+      "application_number": "ANDA213651",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-09",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=ANDA213651"
+    },
+    {
+      "drug_name": "ATTRUBY",
+      "generic_name": "ACORAMIDIS HYDROCHLORIDE",
+      "application_number": "NDA216540",
+      "submission_type": "SUPPL",
+      "submission_status": "AP",
+      "approval_date": "2026-12-18",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=DrugDetails.process&drugSeq=NDA216540"
     }
   ]
 }
